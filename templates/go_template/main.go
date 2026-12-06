@@ -5,19 +5,19 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/MMielenz/aoc/utils"
+	. "github.com/MMielenz/aoc/utils"
 )
 
 func part1(inputFile string) int {
 	result := 0
-	lines := utils.ReadLines(inputFile)
+	lines := ReadLines(inputFile)
 
 	return result
 }
 
 func part2(inputFile string) int {
 	result := 0
-	lines := utils.ReadLines(inputFile)
+	lines := ReadLines(inputFile)
 
 	return result
 }
