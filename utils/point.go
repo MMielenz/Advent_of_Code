@@ -33,8 +33,12 @@ func (p Point) ManhattanDistance(other Point) int {
 }
 
 var (
-	VectorUp    = Vector{X: 0, Y: 1}
-	VectorDown  = Vector{X: 0, Y: -1}
-	VectorLeft  = Vector{X: -1, Y: 0}
-	VectorRight = Vector{X: 1, Y: 0}
+	VectorUp        = Vector{X: 0, Y: 1}
+	VectorUpRight   = Vector{X: 1, Y: 1}
+	VectorRight     = Vector{X: 1, Y: 0}
+	VectorDownRight = Vector{X: 1, Y: -1}
+	VectorDown      = Vector{X: 0, Y: -1}
+	VectorDownLeft  = Vector{X: -1, Y: -1}
+	VectorLeft      = Vector{X: -1, Y: 0}
+	VectorUpLeft    = Vector{X: -1, Y: 1}
 )
